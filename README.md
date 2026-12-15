@@ -1,45 +1,62 @@
-# Hey, I'm Kimia Bahari! 👋
+# 👋 Hey, I'm Kimia Bahari
 
-### AI Master's Student | Python Developer | Tech Enthusiast
+### AI Graduate Student | Python Developer | Future AI Engineer
 
-I'm passionate about turning ideas into code and exploring how intelligent systems work.
+I'm an Artificial Intelligence M.Sc. student interested in building intelligent systems and turning research ideas into practical applications.
 
-Currently pursuing my M.Sc. in Artificial Intelligence, with a growing interest in Machine Learning, Statistical Learning, Robotics, and Cybersecurity.
+My main interests lie in **Large Language Models (LLMs), AI Agents, and Intelligent Automation**.
 
-### 🧠 What I'm Interested In
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🐍 Python Development
-- 📊 Pattern Recognition & Statistical Learning
-- 🦾 Robotics & Humanoid Simulation
-- 🔐 Network Security & Cybersecurity
-
-### 🚀 What I'm Working On
-
-- Building Python projects and improving my software development skills.
-- Exploring machine learning algorithms and intelligent prediction.
-- Experimenting with humanoid robot simulation using MuJoCo.
-- Learning more about secure systems and network technologies.
-
-### 🛠️ Technologies & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-00599C?style=for-the-badge)
-
-### 📌 Featured Projects
-
-- [Task Scheduler](https://github.com/KimiaBahari/Task-Scheduler-Project) — A Python-based task scheduling application.
-- [Pattern Recognition Assignments](https://github.com/KimiaBahari/pattern-recognition-assignments) — Learning statistical concepts through practical Python implementations.
-- [Fair Conformal](https://github.com/KimiaBahari/fair-conformal) — Exploring fair prediction methods.
-
-### 🌐 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimia-bahari14/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@kimiabahari)
+I'm constantly learning, experimenting, and building projects to explore what's possible with AI.
 
 ---
 
-*"Curiosity is my favorite debugging tool."* ⚡
+### 🧠 Areas of Interest
+
+- 🤖 Large Language Models (LLMs)
+- 🧩 AI Agents & Agentic Systems
+- ⚙️ Intelligent Automation & Workflow Design
+- 📚 Natural Language Processing (NLP)
+- 📊 Machine Learning & Statistical Learning
+- 🦾 Robotics & Intelligent Systems
+
+### 🚀 Currently Exploring
+
+- Python development and automation
+- LLM-powered applications
+- AI agent architectures and tool integration
+- Machine learning research and implementation
+- Building practical AI projects
+
+### 🛠️ Tech Stack
+
+**Languages & Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**AI & Research**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-00599C?style=flat-square)
+
+### 📌 Featured Projects
+
+- [Fair Conformal](https://github.com/KimiaBahari/fair-conformal) — Exploring fair and reliable prediction methods.
+- [Pattern Recognition](https://github.com/KimiaBahari/pattern-recognition-assignments) — Practical implementations of statistical learning concepts.
+- [Task Scheduler](https://github.com/KimiaBahari/Task-Scheduler-Project) — A Python-based task scheduling project.
+
+### 🎯 My Goal
+
+To explore the world of LLMs, build intelligent agents, automate real-world workflows, and develop AI systems that solve meaningful problems.
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimia-bahari14/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@kimiabahari)
+
+---
+
+*Always learning. Always building. Always curious. ⚡*
