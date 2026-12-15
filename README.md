@@ -1,62 +1,101 @@
-# 👋 Hey, I'm Kimia Bahari
+\<!--   GitHub Profile README   Username: KimiaBahari   Theme: Neon Purple -->
 
-### AI Graduate Student | Python Developer | Future AI Engineer
+\<div align="center">
 
-I'm an Artificial Intelligence M.Sc. student interested in building intelligent systems and turning research ideas into practical applications.
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:6A00F5,100:00C2FF&height=220&section=header&text=KIMIA%20BAHARI&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Robotics%20%7C%20Intelligent%20Systems&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:16002B,45:6A00F5,100:00C2FF\&height=220\&section=header\&text=KIMIA%20BAHARI\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Artificial%20Intelligence%20%7C%20Robotics%20%7C%20Intelligent%20Systems\&descAlignY=60\&descSize=16)" width="100%" />
 
-My main interests lie in **Large Language Models (LLMs), AI Agents, and Intelligent Automation**.
+# Hi, I'm Kimia! 👋
 
-I'm constantly learning, experimenting, and building projects to explore what's possible with AI.
+### AI Graduate Student | Python Developer | Robotics Enthusiast
 
----
+*Exploring intelligent systems and building ideas into reality.*
 
-### 🧠 Areas of Interest
 
-- 🤖 Large Language Models (LLMs)
-- 🧩 AI Agents & Agentic Systems
-- ⚙️ Intelligent Automation & Workflow Design
-- 📚 Natural Language Processing (NLP)
-- 📊 Machine Learning & Statistical Learning
-- 🦾 Robotics & Intelligent Systems
 
-### 🚀 Currently Exploring
-
-- Python development and automation
-- LLM-powered applications
-- AI agent architectures and tool integration
-- Machine learning research and implementation
-- Building practical AI projects
-
-### 🛠️ Tech Stack
-
-**Languages & Development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**AI & Research**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-00599C?style=flat-square)
-
-### 📌 Featured Projects
-
-- [Fair Conformal](https://github.com/KimiaBahari/fair-conformal) — Exploring fair and reliable prediction methods.
-- [Pattern Recognition](https://github.com/KimiaBahari/pattern-recognition-assignments) — Practical implementations of statistical learning concepts.
-- [Task Scheduler](https://github.com/KimiaBahari/Task-Scheduler-Project) — A Python-based task scheduling project.
-
-### 🎯 My Goal
-
-To explore the world of LLMs, build intelligent agents, automate real-world workflows, and develop AI systems that solve meaningful problems.
-
-### 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimia-bahari14/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@kimiabahari)
+\</div>
 
 ---
 
-*Always learning. Always building. Always curious. ⚡*
+## 💜 About Me
+
+I'm a graduate student in Artificial Intelligence with a growing interest in developing intelligent and autonomous systems.
+
+- 🎓 Studying Artificial Intelligence.
+- 🤖 Exploring humanoid robotics and robotic simulation.
+- 🐍 Learning and developing with Python.
+- 🧠 Interested in Large Language Models (LLMs) and AI Agents.
+- ⚙️ Passionate about intelligent automation and machine learning.
+- 🚀 Always learning, experimenting, and building new things.
+
+## 🛠️ Technologies & Tools
+
+\<div align="center">
+
+
+
+\</div>
+
+**Currently exploring:**
+
+- Artificial Intelligence & Machine Learning
+- Large Language Models (LLMs)
+- AI Agents & Intelligent Automation
+- Robotics & MuJoCo Simulation
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KimiaBahari&show_icons=true&theme=midnight-purple&hide_border=true&count_private=false](https://github-readme-stats.vercel.app/api?username=KimiaBahari\&show_icons=true\&theme=midnight-purple\&hide_border=true\&count_private=false)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KimiaBahari&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=KimiaBahari\&layout=compact\&theme=midnight-purple\&hide_border=true\&langs_count=8)" />
+
+\</div>
+
+## 🚀 Featured Projects
+
+### 📅 Task Scheduler
+
+A Python-based task scheduling application with desktop notification reminders.
+
+- Add, remove, and list tasks.
+- Schedule reminders using time-based monitoring.
+- Desktop notifications with Plyer.
+
+**Tech:** Python · Plyer · Unittest
+
+
+
+### 🤖 G1 Humanoid Robot Simulation
+
+A custom humanoid robotics project focused on simulating human-like movements.
+
+- 22 actuated joints.
+- Physics-based joint power calculations.
+- Walking, running, and showcase movements.
+- MuJoCo simulation and control.
+
+**Tech:** Python · MuJoCo · Robotics · Physics-based Modeling
+
+*Currently under development.*
+
+## 🌱 Current Learning Journey
+
+I'm continuously expanding my knowledge in:
+
+- Deep Learning
+- Natural Language Processing
+- Large Language Models
+- Multi-Agent Systems
+- Reinforcement Learning
+- Humanoid Robotics
+
+---
+
+\<div align="center">
+
+### ✨ Think. Build. Learn. Repeat.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:6A00F5,100:16002B&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,50:6A00F5,100:16002B\&height=100\&section=footer)" width="100%" />
+
+\</div>
