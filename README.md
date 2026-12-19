@@ -103,40 +103,6 @@ Reproduction and extension of a 2025 research paper on fair prediction sets thro
 
 **Technologies:** Python · Machine Learning · Conformal Prediction · Gradient Boosting · NSGA-II
 
-### 📊 [Pattern Recognition Assignments](https://github.com/KimiaBahari/pattern-recognition-assignments)
-
-A collection of practical solutions for Pattern Recognition coursework.
-
-- Mathematical problem-solving and analytical approaches.
-- Hand-worked solutions followed by Python implementations.
-- Computational verification of results.
-
-**Technologies:** Python · Statistical Learning · Pattern Recognition
-
-### 📅 [Task Scheduler](https://github.com/KimiaBahari/Task-Scheduler-Project)
-
-A Python-based task scheduling application developed as my CS50P final project.
-
-- Add, remove, and list scheduled tasks.
-- Set specific execution times.
-- Desktop notifications and reminders.
-- Unit testing.
-
-**Technologies:** Python · Plyer · Unittest
-
-### 🚗 Car Land — Automotive Website
-
-An automobile-themed website developed as my CS50x final project.
-
-- Automotive image gallery with car descriptions.
-- Interactive navigation and visual elements.
-- User registration with name, email, and preferred car brand.
-- PHP-based form processing and local data storage.
-
-**Technologies:** HTML · CSS · JavaScript · PHP · XAMPP
-
-🎥 [Watch the Car Land Demo](https://youtu.be/2Oa5VqZLU8s)
-
 ## 🌱 Currently Exploring
 
 - C++ Programming
